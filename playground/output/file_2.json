@@ -1,0 +1,89 @@
+{
+  "name" : "root",
+  "hash" : "afc6bd6f8f8ae7df329421f83ef5c9058ff2934728aa0a3722e4e14b6a0309aa",
+  "directory" : true,
+  "children" : [ {
+    "name" : "META-INF",
+    "hash" : "d800967309bbd91ea9bedd41f43c899360b0b153dd859129c084a95ff244442f",
+    "directory" : true,
+    "children" : [ {
+      "name" : "MANIFEST.MF",
+      "hash" : "cb202c46eccdb6ad857422c3068dd9ecd65340b7a4302d3ff43ca9c69fe4a79a",
+      "directory" : false
+    }, {
+      "name" : "maven",
+      "hash" : "b667b8c5796d718e52f2259529cb72962b8897b04d89b9e66d6678b48b14974a",
+      "directory" : true,
+      "children" : [ {
+        "name" : "ch.unibe",
+        "hash" : "b248a2c54b8b9bba54e4f127b2ae7908c39ab254b01ca062cbf607306ee6ef1b",
+        "directory" : true,
+        "children" : [ {
+          "name" : "code-dna",
+          "hash" : "b17e2b99c11d6311b9103b6e1ea076f6fc115cadb749126653478c02f0e926e5",
+          "directory" : true,
+          "children" : [ {
+            "name" : "pom.properties",
+            "hash" : "1643e1da979b57246ef41a4a27182e241c672d55da52eef46f0ef99c4a82f8bd",
+            "directory" : false
+          }, {
+            "name" : "pom.xml",
+            "hash" : "ba879d0ac8f157721d3d00e9287f30498428ca7575a3155c902cace86faac590",
+            "directory" : false
+          } ]
+        } ]
+      } ]
+    } ]
+  }, {
+    "name" : "ch",
+    "hash" : "2db01139c675af629134370f37b8d01b97fba79bd5a88dbbd7a9c31d9b570d78",
+    "directory" : true,
+    "children" : [ {
+      "name" : "unibe",
+      "hash" : "dfbe8e28b5b510d0688d76a6247ca2c6dce6038a17425b13098293217cade31e",
+      "directory" : true,
+      "children" : [ {
+        "name" : "cli",
+        "hash" : "00268b0dd57baf03bdd402e2fb4083b868d9bfab0730cb2d59187d373033a628",
+        "directory" : true,
+        "children" : [ {
+          "name" : "RootCli.class",
+          "hash" : "f998c5b25c53305448255ed7d1ba2b900e1c8a65f6c4f1805e31056328f83edb",
+          "directory" : false
+        }, {
+          "name" : "BuildCommand.class",
+          "hash" : "6ef01a08f242effa0d89070747354225fe68ae0649c9f22b21efb974248ae56a",
+          "directory" : false
+        }, {
+          "name" : "CompareCommand.class",
+          "hash" : "ffd4d1cf703785d3bac1dc53bce9a7f01f627451c614fcbdc458e408cd23f47d",
+          "directory" : false
+        } ]
+      }, {
+        "name" : "Main.class",
+        "hash" : "b724720159eb9ea2caa0f405111854bc015488f499cc8d971c7fc6ac01e208c8",
+        "directory" : false
+      }, {
+        "name" : "MerkleTree$Node.class",
+        "hash" : "84967ddb40d1e3c905f5fb8937336056bdb9ebf7bea5c3c2155166d720153624",
+        "directory" : false
+      }, {
+        "name" : "MerkleComparator$ComparisonResult.class",
+        "hash" : "fdc1e250700d3b75697edde0cb8a50a14239469209377c875623e22d7db0af68",
+        "directory" : false
+      }, {
+        "name" : "MerkleTree.class",
+        "hash" : "590e9a0ef142971cfd3b4d54b1a0fbe186154b464316568f205acd8c9e87b420",
+        "directory" : false
+      }, {
+        "name" : "Util.class",
+        "hash" : "23353e7402bf5f22e9b041a0d0633b264ebb3235c631b42a072900de4dcf24f6",
+        "directory" : false
+      }, {
+        "name" : "MerkleComparator.class",
+        "hash" : "5f602ea012a5793809c561bdae77363255e79ae0e792d97e8cfb8a0ae6404d1b",
+        "directory" : false
+      } ]
+    } ]
+  } ]
+}

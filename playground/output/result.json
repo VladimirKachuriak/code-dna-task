@@ -1,0 +1,7 @@
+{
+  "similarity" : 75.0,
+  "added" : [ ],
+  "removed" : [ ],
+  "changed" : [ "root/ch/unibe/MerkleTree.class", "root/ch/unibe/MerkleTree$Node.class", "root/ch/unibe/cli/BuildCommand.class" ],
+  "same" : [ "root/META-INF/maven/ch.unibe/code-dna/pom.properties", "root/ch/unibe/Util.class", "root/ch/unibe/cli/CompareCommand.class", "root/META-INF/MANIFEST.MF", "root/META-INF/maven/ch.unibe/code-dna/pom.xml", "root/ch/unibe/cli/RootCli.class", "root/ch/unibe/MerkleComparator.class", "root/ch/unibe/Main.class", "root/ch/unibe/MerkleComparator$ComparisonResult.class" ]
+}
